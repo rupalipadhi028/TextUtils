@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Textutils</title>
+
+
+</head>
+<body>
+<h1>Welcome to Text analyzer.Enter your text below</h1>
+<form action='/analyze' method='get'>
+    <textarea name='text' style='width: 738px; height: 122px;'></textarea><br>
+    <label>
+    <input type="checkbox" name="removepunc">Remove Punctuations
+    </label>
+    <br>
+    <label>
+    <input type="checkbox" name="uppercase">In uppercase
+        </label>
+        <br>
+    <label>
+    <input type="checkbox" name="newlineremover">Remove new line
+        </label>
+        <br>
+    <label>
+    <input type="checkbox" name="extraspaceremover">Remove Extra Space
+        </label>
+        <br>
+    <label>
+    <input type="checkbox" name="charcount">Character Count
+        </label>
+        <br>
+
+    <button type="submit">Analyze Text</button>
+</form>
+
+
+</body>
+</html>
